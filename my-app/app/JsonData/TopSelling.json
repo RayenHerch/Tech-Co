@@ -1,0 +1,122 @@
+[
+  {
+    "Id": "BestDeals1",
+    "image": "/BestDeals/topSelling_1.png",
+    "title": "Souris Gaming Optique 26000 DPI",
+    "price": "$79.99",
+    "lessprice": "$120",
+    "review": "(5k)",
+    "ctg": "Computer & Gaming",
+    "sold": "18/35"
+  },
+  {
+    "Id": "BestDeals2",
+    "image": "/BestDeals/topSelling_2.png",
+    "title": "Clavier Mécanique TKL RGB Pro",
+    "price": "$149.99",
+    "lessprice": "$199",
+    "review": "(3.5k)",
+    "ctg": "Computer & Gaming",
+    "sold": "25/40"
+  },
+  {
+    "Id": "BestDeals3",
+    "image": "/BestDeals/topSelling_3.png",
+    "title": "Écran Gaming 27\" 165Hz 1ms QHD",
+    "price": "$399.00",
+    "lessprice": "$550",
+    "review": "(7.2k)",
+    "ctg": "Computer & Gaming",
+    "sold": "12/30"
+  },
+  {
+    "Id": "BestDeals4",
+    "image": "/BestDeals/topSelling_4.png",
+    "title": "Casque-Micro 7.1 Sans Fil Pro",
+    "price": "$119.50",
+    "lessprice": "$150",
+    "review": "(4.8k)",
+    "ctg": "Computer & Gaming",
+    "sold": "30/50"
+  },
+  {
+    "Id": "BestDeals5",
+    "image": "/BestDeals/topSelling_5.png",
+    "title": "Smartphone Flagship 6.7\" OLED",
+    "price": "$799.00",
+    "lessprice": "$999",
+    "review": "(10k)",
+    "ctg": "Mobile & Accessoires",
+    "sold": "55/100"
+  },
+  {
+    "Id": "BestDeals6",
+    "image": "/BestDeals/topSelling_15.png",
+    "title": "Écouteurs Sans Fil Pro ANC",
+    "price": "$189.99",
+    "lessprice": "$250",
+    "review": "(6.1k)",
+    "ctg": "Mobile & Accessoires",
+    "sold": "45/80"
+  },
+  {
+    "Id": "BestDeals7",
+    "image": "/BestDeals/topSelling_7.png",
+    "title": "Smartwatch Connectée GPS/ECG",
+    "price": "$249.00",
+    "lessprice": "$329",
+    "review": "(2.9k)",
+    "ctg": "Mobile & Accessoires",
+    "sold": "22/50"
+  },
+  {
+    "Id": "BestDeals8",
+    "image": "/BestDeals/topSelling_8.png",
+    "title": "Hub USB-C 10-en-1 (HDMI/PD)",
+    "price": "$45.99",
+    "lessprice": "$60",
+    "review": "(8.5k)",
+    "ctg": "Périphériques",
+    "sold": "65/90"
+  },
+  {
+    "Id": "BestDeals9",
+    "image": "/BestDeals/topSelling_9.png",
+    "title": "Webcam 4K avec Cache de Confidentialité",
+    "price": "$89.99",
+    "lessprice": "$130",
+    "review": "(4.1k)",
+    "ctg": "Périphériques",
+    "sold": "15/30"
+  },
+  {
+    "Id": "BestDeals10",
+    "image": "/BestDeals/topSelling_10.png",
+    "title": "Drone Pliable 4K avec Suivi GPS",
+    "price": "$450.00",
+    "lessprice": "$600",
+    "review": "(1.9k)",
+    "ctg": "Drones & Caméras",
+    "sold": "8/20"
+  },
+  {
+    "Id": "BestDeals11",
+    "image": "/BestDeals/topSelling_11.png",
+    "title": "Disque SSD Portable 2To NVMe",
+    "price": "$169.99",
+    "lessprice": "$210",
+    "review": "(5.3k)",
+    "ctg": "Stockage",
+    "sold": "40/75"
+  },
+  {
+    "Id": "BestDeals12",
+    "image": "/BestDeals/topSelling_12.png",
+    "title": "Répéteur WiFi Mesh Tri-Bande",
+    "price": "$129.00",
+    "lessprice": "$180",
+    "review": "(3.7k)",
+    "ctg": "Réseau & Domotique",
+    "sold": "19/40"
+  }
+]

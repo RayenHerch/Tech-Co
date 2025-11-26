@@ -1,0 +1,34 @@
+[
+ 
+{
+  "Id": "BestDeals3",
+  "image": "/BestDeals/product-img3.jpg",
+  "title": "ProMax Wireless Headphones",
+  "price": "$89.50",
+  "lessprice": "$149.00",
+  "review": "(7.1K)",
+  "ctg": "Audio & Music",
+  "sold": "55/80"
+},
+{
+  "Id": "BestDeals4",
+  "image": "/BestDeals/product-img4.jpg",
+  "title": "Mechanical RGB Gaming Keyboard",
+  "price": "$49.99",
+  "lessprice": "$89.99",
+  "review": "(3.9K)",
+  "ctg": "Computer & Gaming",
+  "sold": "73/120"
+},
+{
+  "Id": "BestDeals5",
+  "image": "/BestDeals/product-img5.jpg",
+  "title": "Smart Home Security Camera 1080p",
+  "price": "$39.00",
+  "lessprice": "$69.00",
+  "review": "(6.5K)",
+  "ctg": "Smart Home",
+  "sold": "21/40"
+}
+
+]

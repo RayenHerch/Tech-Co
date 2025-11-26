@@ -1,0 +1,33 @@
+[
+{
+  "Id": "BestDeals2",
+  "image": "/BestDeals/product-img2.jpg",
+  "title": "UltraSharp 27” 4K Monitor",
+  "price": "$329.99",
+  "lessprice": "$499.99",
+  "review": "(2.3K)",
+  "ctg": "Displays & Accessories",
+  "sold": "42/60"
+},
+{
+  "Id": "BestDeals3",
+  "image": "/BestDeals/product-img3.jpg",
+  "title": "ProMax Wireless Headphones",
+  "price": "$89.50",
+  "lessprice": "$149.00",
+  "review": "(7.1K)",
+  "ctg": "Audio & Music",
+  "sold": "55/80"
+},
+{
+  "Id": "BestDeals4",
+  "image": "/BestDeals/product-img4.jpg",
+  "title": "Mechanical RGB Gaming Keyboard",
+  "price": "$49.99",
+  "lessprice": "$89.99",
+  "review": "(3.9K)",
+  "ctg": "Computer & Gaming",
+  "sold": "73/120"
+}
+
+]
